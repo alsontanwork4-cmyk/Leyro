@@ -5,13 +5,13 @@ import (
 	"log/slog"
 	"strings"
 
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	"github.com/Wei-Shaw/sub2api/internal/handler/dto"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/ip"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/response"
-	middleware2 "github.com/Wei-Shaw/sub2api/internal/server/middleware"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/Wei-Shaw/leryo/internal/config"
+	"github.com/Wei-Shaw/leryo/internal/handler/dto"
+	infraerrors "github.com/Wei-Shaw/leryo/internal/pkg/errors"
+	"github.com/Wei-Shaw/leryo/internal/pkg/ip"
+	"github.com/Wei-Shaw/leryo/internal/pkg/response"
+	middleware2 "github.com/Wei-Shaw/leryo/internal/server/middleware"
+	"github.com/Wei-Shaw/leryo/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

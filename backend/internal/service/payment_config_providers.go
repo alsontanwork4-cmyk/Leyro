@@ -8,12 +8,12 @@ import (
 	"strconv"
 	"strings"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/paymentorder"
-	"github.com/Wei-Shaw/sub2api/ent/paymentproviderinstance"
-	"github.com/Wei-Shaw/sub2api/internal/payment"
-	"github.com/Wei-Shaw/sub2api/internal/payment/provider"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/paymentorder"
+	"github.com/Wei-Shaw/leryo/ent/paymentproviderinstance"
+	"github.com/Wei-Shaw/leryo/internal/payment"
+	"github.com/Wei-Shaw/leryo/internal/payment/provider"
+	infraerrors "github.com/Wei-Shaw/leryo/internal/pkg/errors"
 )
 
 // validateProviderConfig runs the provider's constructor to surface config-level

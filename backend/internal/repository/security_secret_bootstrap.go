@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/securitysecret"
-	"github.com/Wei-Shaw/sub2api/internal/config"
+	"github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/securitysecret"
+	"github.com/Wei-Shaw/leryo/internal/config"
 )
 
 const (

@@ -9,9 +9,9 @@ import (
 	"strconv"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/paymentauditlog"
-	"github.com/Wei-Shaw/sub2api/ent/paymentorder"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/paymentauditlog"
+	"github.com/Wei-Shaw/leryo/ent/paymentorder"
 )
 
 // --- Dashboard & Analytics ---

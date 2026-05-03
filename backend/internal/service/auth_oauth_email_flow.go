@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/redeemcode"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/redeemcode"
 )
 
 func normalizeOAuthSignupSource(signupSource string) string {
@@ -41,7 +41,7 @@ func (s *AuthService) SendPendingOAuthVerifyCode(ctx context.Context, email stri
 		return nil, ErrServiceUnavailable
 	}
 
-	siteName := "Sub2API"
+	siteName := "Leryo"
 	if s.settingService != nil {
 		siteName = s.settingService.GetSiteName(ctx)
 	}

@@ -19,12 +19,12 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/oauth"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/response"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/internal/config"
+	infraerrors "github.com/Wei-Shaw/leryo/internal/pkg/errors"
+	"github.com/Wei-Shaw/leryo/internal/pkg/oauth"
+	"github.com/Wei-Shaw/leryo/internal/pkg/response"
+	"github.com/Wei-Shaw/leryo/internal/service"
 
 	"github.com/gin-gonic/gin"
 	"github.com/golang-jwt/jwt/v5"

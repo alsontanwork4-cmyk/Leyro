@@ -13,14 +13,14 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/authidentity"
-	"github.com/Wei-Shaw/sub2api/ent/authidentitychannel"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/httpclient"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/logger"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/pagination"
-	"github.com/Wei-Shaw/sub2api/internal/util/httputil"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/authidentity"
+	"github.com/Wei-Shaw/leryo/ent/authidentitychannel"
+	infraerrors "github.com/Wei-Shaw/leryo/internal/pkg/errors"
+	"github.com/Wei-Shaw/leryo/internal/pkg/httpclient"
+	"github.com/Wei-Shaw/leryo/internal/pkg/logger"
+	"github.com/Wei-Shaw/leryo/internal/pkg/pagination"
+	"github.com/Wei-Shaw/leryo/internal/util/httputil"
 )
 
 // AdminService interface defines admin management operations

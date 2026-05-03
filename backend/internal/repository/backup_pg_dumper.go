@@ -6,8 +6,8 @@ import (
 	"io"
 	"os/exec"
 
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/Wei-Shaw/leryo/internal/config"
+	"github.com/Wei-Shaw/leryo/internal/service"
 )
 
 // PgDumper implements service.DBDumper using pg_dump/psql

@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/Wei-Shaw/leryo/internal/config"
+	"github.com/Wei-Shaw/leryo/internal/service"
 )
 
 // AESEncryptor implements SecretEncryptor using AES-256-GCM

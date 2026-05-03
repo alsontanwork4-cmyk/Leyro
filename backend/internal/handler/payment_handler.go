@@ -6,13 +6,13 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/internal/payment"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/pagination"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/response"
-	middleware2 "github.com/Wei-Shaw/sub2api/internal/server/middleware"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/internal/payment"
+	infraerrors "github.com/Wei-Shaw/leryo/internal/pkg/errors"
+	"github.com/Wei-Shaw/leryo/internal/pkg/pagination"
+	"github.com/Wei-Shaw/leryo/internal/pkg/response"
+	middleware2 "github.com/Wei-Shaw/leryo/internal/server/middleware"
+	"github.com/Wei-Shaw/leryo/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/internal/pkg/httpclient"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/Wei-Shaw/leryo/internal/pkg/httpclient"
+	"github.com/Wei-Shaw/leryo/internal/service"
 )
 
 type pricingRemoteClient struct {

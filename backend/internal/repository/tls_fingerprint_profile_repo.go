@@ -3,10 +3,10 @@ package repository
 import (
 	"context"
 
-	"github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/tlsfingerprintprofile"
-	"github.com/Wei-Shaw/sub2api/internal/model"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/tlsfingerprintprofile"
+	"github.com/Wei-Shaw/leryo/internal/model"
+	"github.com/Wei-Shaw/leryo/internal/service"
 )
 
 type tlsFingerprintProfileRepository struct {

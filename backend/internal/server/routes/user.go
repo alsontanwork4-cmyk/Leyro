@@ -1,9 +1,9 @@
 package routes
 
 import (
-	"github.com/Wei-Shaw/sub2api/internal/handler"
-	"github.com/Wei-Shaw/sub2api/internal/server/middleware"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/Wei-Shaw/leryo/internal/handler"
+	"github.com/Wei-Shaw/leryo/internal/server/middleware"
+	"github.com/Wei-Shaw/leryo/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

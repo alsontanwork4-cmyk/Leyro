@@ -5,9 +5,9 @@ import (
 	"strings"
 	"time"
 
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/response"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	infraerrors "github.com/Wei-Shaw/leryo/internal/pkg/errors"
+	"github.com/Wei-Shaw/leryo/internal/pkg/response"
+	"github.com/Wei-Shaw/leryo/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

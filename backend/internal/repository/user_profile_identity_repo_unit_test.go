@@ -6,11 +6,11 @@ import (
 	"testing"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/authidentity"
-	"github.com/Wei-Shaw/sub2api/ent/authidentitychannel"
-	"github.com/Wei-Shaw/sub2api/ent/identityadoptiondecision"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/authidentity"
+	"github.com/Wei-Shaw/leryo/ent/authidentitychannel"
+	"github.com/Wei-Shaw/leryo/ent/identityadoptiondecision"
+	"github.com/Wei-Shaw/leryo/internal/service"
 	"github.com/stretchr/testify/require"
 )
 

@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/internal/pkg/antigravity"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/logger"
+	"github.com/Wei-Shaw/leryo/internal/pkg/antigravity"
+	"github.com/Wei-Shaw/leryo/internal/pkg/logger"
 )
 
 const (

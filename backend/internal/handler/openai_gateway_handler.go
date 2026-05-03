@@ -11,12 +11,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	pkghttputil "github.com/Wei-Shaw/sub2api/internal/pkg/httputil"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/ip"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/logger"
-	middleware2 "github.com/Wei-Shaw/sub2api/internal/server/middleware"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/Wei-Shaw/leryo/internal/config"
+	pkghttputil "github.com/Wei-Shaw/leryo/internal/pkg/httputil"
+	"github.com/Wei-Shaw/leryo/internal/pkg/ip"
+	"github.com/Wei-Shaw/leryo/internal/pkg/logger"
+	middleware2 "github.com/Wei-Shaw/leryo/internal/server/middleware"
+	"github.com/Wei-Shaw/leryo/internal/service"
 
 	coderws "github.com/coder/websocket"
 	"github.com/gin-gonic/gin"

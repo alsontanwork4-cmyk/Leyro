@@ -4,11 +4,11 @@ import (
 	"context"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/group"
-	"github.com/Wei-Shaw/sub2api/ent/usersubscription"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/pagination"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/group"
+	"github.com/Wei-Shaw/leryo/ent/usersubscription"
+	"github.com/Wei-Shaw/leryo/internal/pkg/pagination"
+	"github.com/Wei-Shaw/leryo/internal/service"
 )
 
 type userSubscriptionRepository struct {

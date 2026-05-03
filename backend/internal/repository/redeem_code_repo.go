@@ -5,11 +5,11 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/redeemcode"
-	"github.com/Wei-Shaw/sub2api/ent/user"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/pagination"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/Wei-Shaw/leryo/ent"
+	"github.com/Wei-Shaw/leryo/ent/redeemcode"
+	"github.com/Wei-Shaw/leryo/ent/user"
+	"github.com/Wei-Shaw/leryo/internal/pkg/pagination"
+	"github.com/Wei-Shaw/leryo/internal/service"
 
 	entsql "entgo.io/ent/dialect/sql"
 )

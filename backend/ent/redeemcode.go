@@ -9,9 +9,9 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/Wei-Shaw/sub2api/ent/group"
-	"github.com/Wei-Shaw/sub2api/ent/redeemcode"
-	"github.com/Wei-Shaw/sub2api/ent/user"
+	"github.com/Wei-Shaw/leryo/ent/group"
+	"github.com/Wei-Shaw/leryo/ent/redeemcode"
+	"github.com/Wei-Shaw/leryo/ent/user"
 )
 
 // RedeemCode is the model entity for the RedeemCode schema.
